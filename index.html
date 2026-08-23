@@ -119,7 +119,7 @@
   <section id="preco">
     <h2>Précommander</h2>
     <p class="lede" style="margin-bottom:14px">Inscris-toi, on t'envoie le lien dès le shop ouvert. 0 € maintenant.</p>
-    <form action="https://formspree.io/f/myzwpqkz" method="POST">
+    <form id="preco-form" action="https://formspree.io/f/myzwpqkz" method="POST">
       <input type="email" name="email" placeholder="ton@email.com" required aria-label="email">
       <select name="gout" aria-label="gout">
         <option value="Original">Original — Sel de mer</option>
@@ -127,8 +127,11 @@
         <option value="Fromage">Fromage & oignon</option>
         <option value="Surprends-moi">Surprends-moi</option>
       </select>
+      <input type="hidden" name="_subject" value="Nouvelle précommande FRIPS">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
       <button type="submit">🍟 Je veux mes FRIPS</button>
     </form>
+    <p id="preco-status" class="fine" role="status" hidden></p>
     <p class="fine">Tu paies à la livraison. Pas de spam.</p>
     <a class="ig" href="https://instagram.com/frips.frites" target="_blank" rel="noopener">📸 @frips.frites</a>
   </section>
@@ -140,5 +143,13 @@
   <p style="margin-top:8px">© 2026 FRIPS</p>
 </div></footer>
 <a class="sticky-cta" href="#preco" aria-label="Precommander FRIPS">🍟 Précommander — 3,90 €</a>
+<script>
+const f=document.getElementById('preco-form'),s=document.getElementById('preco-status');
+f.addEventListener('submit',async e=>{e.preventDefault();s.hidden=false;s.textContent='Envoi…';
+  try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+    s.textContent=r.ok?'🍟 Merci ! Tu es inscrit·e, on t’envoie le lien du shop.':'Oups, réessaie ou écris hello@frips-store.fr';
+    if(r.ok)f.reset();}
+  catch{s.textContent='Pas de réseau — réessaie ou écris hello@frips-store.fr';}});
+</script>
 </body>
 </html>
