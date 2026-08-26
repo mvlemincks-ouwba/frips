@@ -33,6 +33,12 @@ fournisseurs à contacter + une estimation coût/sachet.
 Vente : 3,90 € (Original/Paprika) → marge brute ≈ 2,37 € (≈ 61 %).
 Fromage & oignon 4,20 € → marge ≈ 2,67 €.
 
+## 3b. CFO — contribution réelle (shipping facturé à part)
+Le shipping (2,99 €) est encaissé en plus du prix ; son coût (0,60 €) est déjà
+dans les 1,53 € → surmarge shipping = 2,39 €/sachet. Contribution réelle =
+(3,90 + 2,99) − 1,53 = **5,36 €/sachet** (vs 2,37 € si on oublie le shipping
+facturé). Seuil packaging 5k ≈ 900 € → couvert dès ~380 sachets vendus.
+
 ## 4. Délai
 - 1er lot ~6 sem après : (a) devis packaging validé + (b) réception sachets
   imprimés + (c) créneau co-packer réservé. Goulot : l'impression packaging.
