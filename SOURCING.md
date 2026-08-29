@@ -27,11 +27,22 @@ fournisseurs à contacter + une estimation coût/sachet.
 | Assaisonnement               | 0,05     |
 | Sachet forme frite (5k)      | 0,18     |
 | Co-packing Bretagne          | 0,35     |
-| Expédition précommande       | 0,60     |
-| **Total coût**               | **1,53** |
+| Expédition précommande       | 1,80     |
+| **Total coût**               | **2,73** |
 
-Vente : 3,90 € (Original/Paprika) → marge brute ≈ 2,37 € (≈ 61 %).
-Fromage & oignon 4,20 € → marge ≈ 2,67 €.
+Vente : 3,90 € (Original/Paprika) → marge brute ≈ 1,17 € (≈ 30 %).
+Fromage & oignon 4,20 € → marge ≈ 1,47 €.
+
+## 3b. CFO — seuil de rentabilité (break-even)
+On encaisse par sachet : 3,90 € (produit) + 2,99 € de shipping facturé à part (voir
+landing) = 6,89 €. Contribution/sachet = 6,89 − 2,73 (coût §3) = **4,16 €**.
+Seul coût fixe du 1er lot matérialisé : le packaging forme frite 5 000 u ≈ 900 €
+(0,18 €/u, déjà dans le coût §3).
+- Seuil (amortir le packaging) = 900 / 4,16 ≈ **216 sachets vendus** → break-even du 1er lot.
+- À comparer au seuil « marge brute seule » (1,17 €, shipping non compté) ≈ 769 sachets :
+  le shipping facturé à part accélère le ROI d'environ ×3,6.
+Objectif : ~216 sachets précommandés couvrent le packaging ; tout le reste tombe en marge nette.
+- CFO (réestimé) : shipping précommande porté de 0,60 → 1,80 € (colis suivi 220 g, réaliste La Poste/Mondial Relay) ; tous les seuils ci-dessus recalculés en conséquence.
 
 ## 4. Délai
 - 1er lot ~6 sem après : (a) devis packaging validé + (b) réception sachets
